@@ -13,6 +13,11 @@
     "mapping": [
       {
         "anidbseason": "0",
+        "tmdbseason": "0",
+        "text": ";1-2;2-0;"
+      },
+      {
+        "anidbseason": "0",
         "tvdbseason": "0",
         "text": ";1-2;"
       },
@@ -22,11 +27,6 @@
         "start": "2",
         "end": "16",
         "offset": "9"
-      },
-      {
-        "anidbseason": "0",
-        "tmdbseason": "0",
-        "text": ";1-2;2-0;"
       }
     ]
   }
